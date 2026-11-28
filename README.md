@@ -1,6 +1,6 @@
 # 机杼（jizhu）— Flowise 收编版
 
-> 原项目：[FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise)（0★）· Build AI Agents, Visually。
+> 原项目：[FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise)（55,601★）· Build AI Agents, Visually。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
 
